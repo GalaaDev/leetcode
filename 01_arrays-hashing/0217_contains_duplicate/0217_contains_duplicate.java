@@ -1,7 +1,7 @@
 // Problem: 0217 - Contains Duplicate
 // Difficulty: Easy
 // Topic: Arrays & Hashing
-// URL: https://leetcode.com/problems/contains-duplicate/
+// Neetcode URL: https://neetcode.io/problems/duplicate-integer
 // Leetcode URL: https://leetcode.com/problems/contains-duplicate
 
 import java.util.HashSet;
